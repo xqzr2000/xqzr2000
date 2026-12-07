@@ -12,14 +12,14 @@ I’m a data science student at Pitt. I design experiments and build agents that
 
 ## Current work and what's next
 
-- I’m finishing the 124.7M-parameter language model and the SST-5 sentiment experiment. I’m also reworking the three CMU 11-768 walkthrough notebooks, starting with A2, and adding the cloud-walker notebook. The GPT-2 XL-scale run is on hold.
+- I finished the CS336 adaptation: the 124.7M-parameter language model and its SST-5 sentiment experiment. I’m now reworking the three CMU 11-768 walkthrough notebooks, starting with A2, and adding the cloud-walker notebook. The GPT-2 XL-scale run is paused.
 - My next project is a data-analysis agent that can find relevant information and answer questions about real datasets. I’m considering DABStep and the SQLite tasks in Spider 2.0-Lite, with deployment, monitoring, and an A/B test of two harness versions to follow.
 
 ## Agent systems and model training
 
 - **Russell’s BaseAgent.** A reusable Python ReAct framework with a data science agent that explores CSVs in Jupyter and returns a summary and a runnable notebook. [Repository](https://github.com/xqzr2000/Russells_BaseAgent)
 - **Agent harness (CMU 11-768 A1).** An independent course adaptation using a Docker sandbox to study tool design, context compaction, and token usage. [Repository](https://github.com/xqzr2000/cmu-11-768-assignment-1)
-- **Language modeling from scratch (CS336 adaptation).** I trained a 22.7M-parameter Transformer on TinyStories and completed the first training stage of a 124.7M-parameter Llama-style model on FineWeb-Edu. [Repository](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) · [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md)
+- **Language modeling from scratch (CS336 adaptation).** I trained a 22.7M-parameter Transformer on TinyStories and a 124.7M-parameter Llama-style model on 10B FineWeb-Edu tokens, which scored 31.19% on HellaSwag against 29.65% for OpenAI’s GPT-2 124M. Fine-tuned for SST-5 sentiment classification, it reached 52.2% test accuracy, level with GPT-2 124M. A script reproduces each 124.7M release’s result on a CPU. [Repository](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) · [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md)
 - **Agent reinforcement learning (CMU 11-768 A3).** An independent course adaptation that post-trained Qwen3.5-4B on Modal H100s. On 50 TextCraft tasks, pass@4 went from 14% for the base model to 68% for the step-41 adapter. [Repository](https://github.com/xqzr2000/cmu-11-768-assignment-3) · [Final report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md)
 - **Mario Ops.** Cloud experiments with Double DQN in Colab, Codespaces, and AWS, plus a vision model that plays from screenshots. [Repository](https://github.com/xqzr2000/Mario_Ops)
 

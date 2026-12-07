@@ -12,7 +12,7 @@ I’m a data science student at Pitt. I design experiments and build agents that
 
 ## Current work and what's next
 
-- I finished the CS336 adaptation: the 124.7M-parameter language model and its SST-5 sentiment experiment. I’m now reworking the three CMU 11-768 walkthrough notebooks, starting with A2, and adding the cloud-walker notebook.
+- I’m now reworking the walkthrough notebooks for all three CMU 11-768 assignments, starting with A2 and adding the Cloud Walker notebook. I’m also working on connecting the three projects through their READMEs, so readers can get a unified picture of how the assignments complement one another and contribute to a broader understanding of AI agent development.
 - My next project is a data-analysis agent that can find relevant information and answer questions about real datasets. I’m considering DABStep and the SQLite tasks in Spider 2.0-Lite, with deployment, monitoring, and an A/B test of two harness versions to follow.
 
 ## Agent systems and model training

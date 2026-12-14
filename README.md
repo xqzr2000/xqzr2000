@@ -13,8 +13,8 @@ I’m a data science student at Pitt. I design experiments and build agents that
 
 ## Current work and what's next
 
-- **Next: text-to-SQL.** With DABStep closed, my agent moves on to the SQLite part of Spider 2.0-Lite, where it has to find the right tables and columns before it writes a query. It is also a test of whether the DABStep harness carries over to new data. After that comes deployment, monitoring, and an A/B test of two harness versions, with Jack, BaseAgent’s coordinator, at a public URL by June 2027.
-- **Walkthrough notebooks.** I’ve reworked the A1 and A2 walkthroughs so I can explain each project from them, and their READMEs now link the assignments to each other and to the DABStep work. A3 is next, along with the Cloud Walker notebook.
+- **Next: text-to-SQL.** With DABStep closed, my agent moves on to the SQLite part of Spider 2.0-Lite, where it has to find the right tables and columns before it writes a query. It is also a test of whether the DABStep harness carries over to new data. After Spider, my agent meets the new version of DABStep on questions it hasn’t seen, with a Kaggle Playground competition in the meantime if that version isn’t out yet. Then comes deployment, monitoring, and an A/B test of two harness versions, with Jack, BaseAgent’s coordinator, at a public URL by June 2027.
+- **Walkthrough notebooks.** I’ve reworked the A1 and A2 walkthroughs so I can explain each project from them, and their READMEs now link the assignments to each other and to the DABStep work. A3 is next. A3 and SmolOCR will each get a Cloud Walker notebook on renting GPUs from Modal: what it cost, what broke, and what I’d do differently.
 - **Russell’s Scout, Phase 4.** I label postings on my phone, and the matching rules are measured against my labels. Next comes a quarterly report on what Vancouver data jobs ask for.
 - **Planning: [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR).** My first vision-language model: a budget-limited document OCR model compared with PaddleOCR-VL. No model has been trained yet.
 

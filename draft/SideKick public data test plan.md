@@ -4,6 +4,8 @@ Dec 21, 2026 · @Russell
 
 SideKick’s ranker gets tested on four public datasets through one small adapter each, so the same code and the same NDCG@10 metric fill one comparison table. This page is planning only: no code until there is weekly usage to spare.
 
+> **Update, Dec 21, 2026 (later the same day).** The plan of record is now [`docs/benchmark-plan.md`](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md) in the SideKick repo. Scope: **MIND-small first, then KuaiRec**, after the SQL report. KuaiRand-Pure and MicroLens-100K are parked. This page stays as a reference for the adapter design and the file details of all four datasets.
+
 ## Goal and scope
 
 SideKick’s own evaluation is 19 fully labeled pools (560 labels) from one person, which is too few to show the ranker holds up beyond that person. Public data adds thousands of users without changing the pipeline.
@@ -122,7 +124,7 @@ All four datasets run the same rankers and metrics, split by user so no user’s
 | KuaiRand-Pure | to run | to run | each of the 7 rankers | to run | to run | to run |
 | MicroLens-100K | to run | 30 | each of the 7 rankers | to run (sampled, not comparable) | to run | to run |
 
-The question the table answers: does LightGBM’s lift over the v0 score on SideKick’s 19 pools show up again on data from thousands of users.
+The question the table answers: SideKick’s learned rankers showed no clear improvement over the v0 score (on 20 pools, LightGBM +0.001 NDCG@10, 95% interval −0.015 to +0.018). Do they pull ahead with data from thousands of users?
 
 ## Suggested order
 

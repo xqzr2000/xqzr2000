@@ -1,38 +1,93 @@
-# Hi, I’m Russell
+# Hi, I'm Russell
 
-I’m a data science student at Pitt. I design experiments and build agents that gather and analyze data.
+**Data Scientist & AI Engineer | Applied machine learning, data systems, and reliable AI agents**
 
-[Current work](#current-work-and-whats-next) · [Study notebooks and reflections](#study-notebooks-and-reflections)
+I'm a Master of Data Science student at the University of Pittsburgh. I build systems that collect and analyze data, test competing approaches, and turn the results into useful tools.
 
-## Applied data science
+My interest sits where **data science meets AI engineering**: understanding the problem, establishing a baseline, measuring what works, and making the system reliable enough to use. I also bring 15 years of experience designing and operating data systems for analytical laboratories. That experience shaped how I think about data quality, automation, and decisions that depend on trustworthy results.
 
-- **Data-analysis agent on DABStep (Russell’s BaseAgent).** My agent answered all 450 questions of the DABStep benchmark unattended, and I improved it over five measured versions, from 51.1% to 79.3% correct (mean of two runs). Running the same code twice showed that a single score was mostly noise, so the last version changed the tools until the slips I found in the logs could no longer happen silently. That cut the questions that flipped between two runs from 42 to 16. Each full run cost about $1.50. [Results](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase/02-dabstep) · [Walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [All seven runs](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md)
-- **Data-visualization agent evaluation (CMU 11-768 A2).** In this independent course adaptation, I used human labels and an error taxonomy to diagnose the evaluator’s mistakes. The final evaluator scored 0.8726 macro-MCC on 110 public seed runs, up from 0.5235 at baseline. [Repository](https://github.com/xqzr2000/cmu-11-768-assignment-2) · [Final report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf) · [Walkthrough](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/notebooks/CMU_11_768_Assignment_2_Project_Walkthrough.ipynb)
-- **YouTube-SideKick.** A recommendation engine with hand-labeled data, offline ranking experiments, and a Chrome side panel. In a seven-video comparison, 66% of SideKick’s top-ten suggestions and 49% of YouTube’s were labeled good. [Repository](https://github.com/xqzr2000/YouTube-SideKick) · [Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md)
-- **Russell’s Scout.** A scheduled pipeline that collects, deduplicates, and scores Vancouver job postings and stores them in PostgreSQL. It completed 14 sweeps, seven digests, and seven backups in a week of unattended operation, and an agent on a timer now repairs its scrapers for about $2 a month. [Repository](https://github.com/xqzr2000/russells-scout) · [Walkthrough](https://github.com/xqzr2000/russells-scout/blob/main/notebooks/Russells_Scout_Project_Walkthrough.ipynb) · [Run results](https://github.com/xqzr2000/russells-scout/blob/main/docs/phase2-results.md)
+**Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [AI and model-training work](#ai-engineering-and-model-training) · [What I'm building next](#what-im-building-next)
 
-## Current work and what's next
+> **Portfolio website and public interactive demo:** planned. Until they're ready, the repositories, experiment reports, and walkthrough notebooks linked here are the source of truth.
 
-- **Next: text-to-SQL.** With DABStep closed, my agent moves on to the SQLite part of Spider 2.0-Lite, where it has to find the right tables and columns before it writes a query. It is also a test of whether the DABStep harness carries over to new data. After Spider, my agent meets the new version of DABStep on questions it hasn’t seen, with a Kaggle Playground competition in the meantime if that version isn’t out yet. Then comes deployment, monitoring, and an A/B test of two harness versions, with Jack, BaseAgent’s coordinator, at a public URL by June 2027.
-- **Walkthrough notebooks.** I’ve reworked the A1 and A2 walkthroughs so I can explain each project from them, and their READMEs now link the assignments to each other and to the DABStep work. A3 is next. A3 and SmolOCR will each get a Cloud Walker notebook on renting GPUs from Modal: what it cost, what broke, and what I’d do differently.
-- **Russell’s Scout, Phase 4.** I label postings on my phone, and the matching rules are measured against my labels. Next comes a quarterly report on what Vancouver data jobs ask for.
-- **Planning: [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR).** My first vision-language model: a budget-limited document OCR model compared with PaddleOCR-VL. No model has been trained yet.
+## Featured projects
 
-## Agent systems and model training
+### 1. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
 
-- **Russell’s BaseAgent.** A reusable Python ReAct framework with a chat room where Jack, a coordinator, hands tasks to specialists: a data scientist that explores data in Jupyter and trains models on a Colab GPU, a data analyst built on DABStep, and a chess coach. Each task the agent takes on is documented in the showcase, with every failure and the change that fixed it. [Repository](https://github.com/xqzr2000/Russells_BaseAgent) · [Showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
-- **Agent harness (CMU 11-768 A1).** An independent course adaptation using a Docker sandbox to study tool design, context compaction, and token usage. [Repository](https://github.com/xqzr2000/cmu-11-768-assignment-1)
-- **Language modeling from scratch (CS336 adaptation).** I trained a 22.7M-parameter Transformer on TinyStories and a 124.7M-parameter Llama-style model on 10B FineWeb-Edu tokens, which scored 31.19% on HellaSwag against 29.65% for OpenAI’s GPT-2 124M. Fine-tuned for SST-5 sentiment classification, it reached 52.2% test accuracy, level with GPT-2 124M. A script reproduces each 124.7M release’s result on a CPU. [Repository](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) · [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md)
-- **Agent reinforcement learning (CMU 11-768 A3).** An independent course adaptation that post-trained Qwen3.5-4B on Modal H100s. On 50 TextCraft tasks, pass@4 went from 14% for the base model to 68% for the step-41 adapter. [Repository](https://github.com/xqzr2000/cmu-11-768-assignment-3) · [Final report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md)
-- **Mario Ops.** Cloud experiments with Double DQN in Colab, Codespaces, and AWS, plus a vision model that plays from screenshots. [Repository](https://github.com/xqzr2000/Mario_Ops)
+**AI engineering · tool use · evaluation · reproducibility**
 
-## Product prototypes
+I built a reusable Python agent framework with specialist agents, tool validation, memory management, logging, and a web chat interface. The main question is not just whether an agent can answer an analytical question, but **whether it can do so consistently and explainably**.
 
-- **WiseShelf.** A Pitt Blitz prototype for a unified shopping cart with AI-assisted budgeting. [Repository and demo](https://github.com/xqzr2000/Side_Cart_Blitz)
-- **SideBuySide.** A Chrome side-panel shopping shelf that collects product cards from retailer pages. [Repository and demo](https://github.com/xqzr2000/SideBuySide_Blitz)
-- **Vibe Coded Shopper.** A terminal-based shopping group chat that experiments with different agent personalities. [Repository](https://github.com/xqzr2000/Vibe_Coded_Shopper)
-- **Focus Room.** An educational two-agent chat prototype for ADHD screening conversations and researching attention-training resources. [Repository](https://github.com/xqzr2000/Vibe_Coded_ADHD_Game_Room)
+On the 450-question DABStep benchmark, five measured versions improved accuracy from **51.1% to 79.3%** (the final figure is the mean of two runs). Repeating an unchanged version revealed 42 questions whose outcomes flipped; changes to the tools and checks brought that down to **16**. The later improvement was as much about consistency as raw accuracy.
 
-## Study notebooks and reflections
+**Now in progress:** the same agent on the 135 SQLite questions of Spider 2.0-Lite, a text-to-SQL benchmark where it must find the right tables and columns before writing a query. The questions were split into 45 dev and 90 held-out before any run, so the final score shows whether the improvements carry over to databases the agent never saw. No result is claimed yet.
 
-My study repository collects the notebooks and longer notes on what I’ve learned and what I’m working to improve. [Notebook index](https://github.com/xqzr2000/Russell-Study-ML/blob/main/README.md#study-notes) · [Learning gaps](https://github.com/xqzr2000/Russell-Study-ML/blob/main/README.md#1-what-im-missing) · [Plan to fall 2027](https://github.com/xqzr2000/Russell-Study-ML/blob/main/README.md#3-order-to-fall-2027) · [Reflection on AI-assisted development](https://github.com/xqzr2000/Russell-Study-ML/blob/main/README.md#4-no-seriously-did-you-write-the-code)
+[Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
+
+### 2. [YouTube-SideKick — recommendation science in a working product](https://github.com/xqzr2000/YouTube-SideKick)
+
+**Applied ML · recommendation systems · labeling · experimentation**
+
+SideKick is a local recommendation pipeline and Chrome side panel that suggests what to watch next based on a viewer's interests rather than popularity alone. I built an evaluation process around **846 manually assigned relevance labels**, compared embeddings, ranking models, and simpler baselines, and kept the simpler ranking approach when learned models failed to improve held-out results.
+
+In a comparison covering **seven current videos**, **66%** of SideKick's top-ten recommendations were labeled good, versus **49%** of YouTube's first ten. This is a small offline comparison—not evidence of a general improvement for all users. The repository explains the experimental design and limitations.
+
+[Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
+
+### 3. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
+
+**Python · PostgreSQL · ETL · scheduling · monitoring**
+
+Scout collects job postings, normalizes and deduplicates records, scores relevance, and produces regular reports. The data-collection scripts run on schedules without spending LLM tokens; a constrained coding agent helps maintain and repair them.
+
+During a documented week of unattended operation, Scout completed **14/14 scheduled sweeps, seven digests, and seven backups**. Its value as a portfolio project is the full operational loop: getting useful data into a database, handling failures, and keeping the pipeline running after the initial prototype.
+
+[Operational results](https://github.com/xqzr2000/russells-scout/blob/main/docs/phase2-results.md) · [Architecture](https://github.com/xqzr2000/russells-scout/blob/main/docs/architecture-plan.md) · [Walkthrough](https://github.com/xqzr2000/russells-scout/blob/main/notebooks/Russells_Scout_Project_Walkthrough.ipynb)
+
+## Selected results
+
+| Question | Evidence | What I learned |
+| --- | --- | --- |
+| Can an analytical agent become more reliable? | DABStep: **51.1% → 79.3%** correct; repeat-run disagreements **42 → 16** | Measure variance and trace individual failures, not just one aggregate score. |
+| Does a more complex recommender help? | Seven-video comparison: **66% vs. 49%** good suggestions; learned rankers did not beat the simple shipped score on held-out pools | Strong baselines and careful labels can matter more than model complexity. |
+| Can a data pipeline operate without constant supervision? | Scout: **14/14 sweeps**, seven digests and seven backups in a recorded week | Automation is an operational responsibility, not just a working script. |
+| Can an evaluator's errors be measured and reduced? | CMU A2 adaptation: macro-MCC **0.5235 → 0.8726** on 110 public seed runs | An evaluation system itself needs failure analysis and testing. |
+
+## AI engineering and model training
+
+I also work through the foundations behind the applied projects: how models are trained, how agents use tools, and how to evaluate their behavior. These are **independent learning projects**, not claims of official course enrollment or course-equivalent grading.
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Stanford CS336 Llama Adaptation](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) | Trained three models from random weights, in a learn → practice → challenge sequence. A **22.7M**-parameter Transformer on TinyStories, then a **124.7M**-parameter Llama-style model on **10B FineWeb-Edu tokens** (**31.19%** HellaSwag against **29.65%** for GPT-2 124M; SST-5 fine-tune level with GPT-2 124M). Then a **1.38B**-parameter model on 6.93B ClimbMix tokens on an 8×H100 Modal node, reaching **DCLM CORE 0.2584** against GPT-2 XL's 0.2565 (one run, inside the spread of identical runs, so *level with*, not *better than*). After SFT and DPO, both chat models are [released on Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT). Track 3 cost **USD 156.10** on Modal. [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md) · [Track 3](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation#3-track-3-a-gpt-2-xl-level-model) · [Chat notebook](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/notebooks/Track3_Chat.ipynb). |
+| [Qwen4-35B-A3B on Colab A100](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) | Self-hosted a 35B sparse mixture-of-experts model on one Colab A100 with Ollama and a Gradio streaming chat (December 20, 2026). This is a first hosting milestone, not a benchmark. The project's real question is how sparse MoE and hybrid attention work, compared with my dense CS336 Llama. Controlled memory-placement and context-length studies are planned. [First hosting milestone](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/docs/FIRST_HOSTING_MILESTONE.md). |
+| [CMU 11-768 A1 — Agent sandbox](https://github.com/xqzr2000/cmu-11-768-assignment-1) | Built a reusable Docker sandbox and studied agent tools, context compaction, and code-repair evaluation. |
+| [CMU 11-768 A2 — Evaluating agents](https://github.com/xqzr2000/cmu-11-768-assignment-2) | Improved a visualization-agent evaluator, documented false positives and negatives, and tested its limits. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf). |
+| [CMU 11-768 A3 — Agent reinforcement learning](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Implemented RL training components and post-trained Qwen3.5-4B using Modal H100s; on 50 TextCraft tasks, measured **14% → 68% pass@4** for base versus the step-41 adapter. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md). |
+| [Mario Ops](https://github.com/xqzr2000/Mario_Ops) | **Complete (December 2026)**, my first reinforcement-learning project. Compared Double DQN training and screenshot-driven vision agents in Super Mario Bros. The latest experiment records **two consecutive World 1-1 finishes**, alongside unsuccessful attempts and controller observations. [Vision-agent experiments](https://github.com/xqzr2000/Mario_Ops/blob/main/Mario_OpenAI/README.md) · [Reflection](https://github.com/xqzr2000/Russell-Study-ML/blob/main/Project_Reflections/Mario_Ops.md). |
+
+## What I'm building next
+
+These are **plans or work in progress**, not completed portfolio results.
+
+1. **An applied SQL and data-quality case study.** lab-data-pipeline (private while it is being built) is a synthetic reconstruction of an analytical laboratory's data workflow: instrument records → validation → PostgreSQL → quality-control checks → client reporting. No employer data or code is used. Its first goal is a reproducible, tested data pipeline; a model-based QC experiment can follow.
+2. **A broader test of the analytical agent (in progress).** BaseAgent's data analyst is now working on Spider 2.0-Lite's text-to-SQL questions, to assess where the DABStep approach transfers and where it fails. Deployment, monitoring and an A/B test of two harness versions follow, by June 2027.
+3. **A public portfolio and bounded interactive demo.** Publish project case studies on a portfolio website and offer a safe, reproducible demonstration of Jack, the BaseAgent coordinator. This is not yet deployed.
+
+[SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR), a budget-constrained vision-language OCR training experiment, is still in its setup/planning phase; no trained result is claimed. The Qwen4 MoE architecture studies are planned too.
+
+## How I work
+
+- **Start with the problem and a baseline.** Define what success means before choosing the model.
+- **Treat data and evaluation as engineering work.** Label examples, test assumptions, compare alternatives, and report limitations.
+- **Follow failures back to the system.** Inspect logs and trajectories, reproduce mistakes, and test whether a change actually improves outcomes.
+- **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
+- **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs distinguish my decisions, experiments, review, and implementation from AI-generated code.
+
+## Earlier prototypes and learning notes
+
+I also explored product concepts and multi-agent interfaces through [SideBuySide](https://github.com/xqzr2000/SideBuySide_Blitz), [WiseShelf](https://github.com/xqzr2000/Side_Cart_Blitz), [Vibe Coded Shopper](https://github.com/xqzr2000/Vibe_Coded_Shopper), and [Focus Room](https://github.com/xqzr2000/Vibe_Coded_ADHD_Game_Room). My [machine-learning study notebooks and reflections](https://github.com/xqzr2000/Russell-Study-ML) document the lessons behind these projects.
+
+---
+
+**Interested in applied ML, data science, or AI engineering?** Start with one of the three featured projects above. Each links to its results, limitations, and reproducible walkthrough.

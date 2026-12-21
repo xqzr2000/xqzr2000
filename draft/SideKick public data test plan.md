@@ -135,25 +135,10 @@ Start with MIND-small, the lightest, to prove the shared code end to end; each s
 3. **KuaiRand-Pure:** 194 MB. Adds real feed order and the random-exposure check.
 4. **MicroLens-100K:** last, because it has positives only and needs sampled negatives. Titles only; covers and video stay out.
 
-## How this maps to EA job postings
-
-The closest EA posting found, Lead Data Scientist, Recommendations in Vancouver (posted November 27, 2026, now closed), asks to generalize recommendation algorithms across titles, which is exactly what one ranker across four datasets shows. It is a lead role with 6+ years required, so it serves as a skills reference.
-
-| Posting asks for | This project shows |
-| --- | --- |
-| Generalize recommendation algorithms across titles | one ranker, four datasets, one adapter each |
-| Build and test recommendation algorithms | v0 score vs LightGBM lambdarank, NDCG@10 with bootstrap intervals |
-| Own experimental design | user-grouped folds, random-exposure check, sampled-negative caveat |
-| Analyze complex, multi-dimensional datasets | four schemas and four feedback signals mapped to one |
-| Python and SQL | Python adapters; one DuckDB SQL query that builds the results table |
-
-Not covered here: PyTorch or TensorFlow, Hive or Hadoop, and AWS or GCP. A later step could run the KuaiRand logs from a cloud bucket.
-
 ## Sources
 
 - [KuaiRec](https://github.com/chongminggao/KuaiRec)
 - [KuaiRand](https://kuairand.com) and its [paper](https://ar5iv.labs.arxiv.org/html/2208.08696)
 - [MicroLens paper](https://arxiv.org/pdf/2309.15379) and [repo](https://github.com/westlake-repl/microlens)
 - [MIND on Azure Open Datasets](https://learn.microsoft.com/en-us/azure/open-datasets/dataset-microsoft-news)
-- [EA Lead Data Scientist, Recommendations](https://jobs.anitab.org/companies/electronic-arts-2-5e26a5f6-7f3f-41bf-b253-483f4ad99ab3/jobs/100876249-lead-data-scientist-recommendations-enterprise-intelligence)
 - YouTube-SideKick repo: `rank/dataset.py`, `rank/metrics.py`, `rank/learn.py`, README

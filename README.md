@@ -24,15 +24,17 @@ On the 450-question DABStep benchmark, five measured versions improved accuracy 
 
 [Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
 
-### 2. [YouTube-SideKick — recommendation science in a working product](https://github.com/xqzr2000/YouTube-SideKick)
+### 2. [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
 
 **Applied ML · recommendation systems · labeling · experimentation**
 
-SideKick is a local recommendation pipeline and Chrome side panel that suggests what to watch next based on a viewer's interests rather than popularity alone. I built an evaluation process around **846 manually assigned relevance labels**, compared embeddings, ranking models, and simpler baselines, and kept the simpler ranking approach when learned models failed to improve held-out results.
+SideKick started as a YouTube recommender: a local pipeline and Chrome side panel that suggests what to watch next based on a viewer's interests rather than popularity alone. I built an evaluation process around **846 manually assigned relevance labels**, compared embeddings, ranking models, and simpler baselines, and kept the simpler ranking approach when learned models failed to improve held-out results.
 
 In a comparison covering **seven current videos**, **66%** of SideKick's top-ten recommendations were labeled good, versus **49%** of YouTube's first ten. This is a small offline comparison—not evidence of a general improvement for all users. The repository explains the experimental design and limitations.
 
-[Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
+**Now in progress:** SQL analysis of synthetic panel events, to work out what a trustworthy click rate is. A test of the ranking methods on public data is planned next. No result is claimed yet.
+
+[Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Benchmark plan](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
 
 ### 3. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
 
@@ -72,7 +74,8 @@ These are **plans or work in progress**, not completed portfolio results.
 
 1. **An applied SQL and data-quality case study.** lab-data-pipeline (private while it is being built) is a synthetic reconstruction of an analytical laboratory's data workflow: instrument records → validation → PostgreSQL → quality-control checks → client reporting. No employer data or code is used. Its first goal is a reproducible, tested data pipeline; a model-based QC experiment can follow.
 2. **A broader test of the analytical agent (in progress).** BaseAgent's data analyst is now working on Spider 2.0-Lite's text-to-SQL questions, to assess where the DABStep approach transfers and where it fails. Deployment, monitoring and an A/B test of two harness versions follow, by June 2027.
-3. **A public portfolio and bounded interactive demo.** Publish project case studies on a portfolio website and offer a safe, reproducible demonstration of Jack, the BaseAgent coordinator. This is not yet deployed.
+3. **Ranking methods on public data.** SideKick's next study asks how much training data a learned ranker needs to beat a fixed score, starting with news clicks (MIND-small), then short videos (KuaiRec). It starts in January 2027 at the earliest.
+4. **A public portfolio and bounded interactive demo.** Publish project case studies on a portfolio website and offer a safe, reproducible demonstration of Jack, the BaseAgent coordinator. This is not yet deployed.
 
 [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR), a budget-constrained vision-language OCR training experiment, is still in its setup/planning phase; no trained result is claimed. The Qwen4 MoE architecture studies are planned too.
 

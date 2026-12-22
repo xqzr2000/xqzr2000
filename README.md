@@ -87,6 +87,8 @@ These are **plans or work in progress**, not completed portfolio results.
 - **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
 - **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs distinguish my decisions, experiments, review, and implementation from AI-generated code.
 
+**A concrete example of how I work with AI agents:** [How we work on Qwen4](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md) documents my collaboration with ChatGPT, a Colab agent, and Codex. In that project, **“we” means me and the AI agents**, with distinct responsibilities for choosing research questions, running notebooks, checking evidence, and approving changes. The [M0 review record](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github) shows a concrete error caught and corrected during review. The full plan → run → results-PR sequence is the protocol for upcoming experiments, not a completed end-to-end result.
+
 ## Earlier prototypes and learning notes
 
 I also explored product concepts and multi-agent interfaces through [SideBuySide](https://github.com/xqzr2000/SideBuySide_Blitz), [WiseShelf](https://github.com/xqzr2000/Side_Cart_Blitz), [Vibe Coded Shopper](https://github.com/xqzr2000/Vibe_Coded_Shopper), and [Focus Room](https://github.com/xqzr2000/Vibe_Coded_ADHD_Game_Room). My [machine-learning study notebooks and reflections](https://github.com/xqzr2000/Russell-Study-ML) document the lessons behind these projects.

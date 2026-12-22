@@ -24,7 +24,7 @@ My study notes put a date on every entry, so I don't have to trust my memory abo
 | Nov | [YouTube-SideKick](https://github.com/xqzr2000/YouTube-SideKick); a week of RL post-training on Modal H100s (CMU 11-768 A3, Nov 9–15); CS336 starts Nov 13: the 22.7M TinyStories model by Nov 18, then the 124.7M model to 10B tokens on a Colab L4 by Nov 28 |
 | Dec 6 | [CS336](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) Tracks 1 and 2 complete: the 124.7M model beats GPT-2 124M on HellaSwag, and its SST-5 fine-tune matches it |
 | Dec 13 | DABStep closed: my agent went from 51.1% to 79.3% over five versions |
-| Dec 15 | Our first animated SVG: SideKick's long Mermaid pipeline chart [redrawn](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/img/pipeline-light.svg) from its real stage counts |
+| Dec 15 | My first animated SVG with the help of Claude: SideKick's long Mermaid pipeline chart [redrawn](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/img/pipeline-light.svg) from its real stage counts |
 | Dec 18 | [Mario_Ops](https://github.com/xqzr2000/Mario_Ops) called complete, with its [reflection](https://github.com/xqzr2000/Russell-Study-ML/blob/main/Project_Reflections/Mario_Ops.md) |
 | Dec 19–20 | Track 3, in one 24-hour push: a 1.38B model from random weights to GPT-2 XL's CORE score on 8×H100s, then SFT and DPO, and both chat models [on Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT). USD 156.10. |
 | Dec 20 | That evening, [Qwen4-35B-A3B](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) self-hosted on a Colab A100, answering in my own Gradio chat |
@@ -45,7 +45,7 @@ From there I picked up Markdown, with LaTeX for the math and Mermaid for diagram
 
 During the product prototypes, I learned TypeScript, HTML, CSS and SVG in Oney's Practical JavaScript: From Scratch to React Specialization (Michigan, on Coursera, summer 2026). It also showed me why I don't write all the code myself. In TypeScript, one obstacle I can't get past puts the entire project on hold. So the coding agents write most of the code, and I spend my time understanding it and owning the whole project.
 
-Later, in YouTube-SideKick's data pipeline, I noticed that Mermaid turned the pipeline into a long flowchart that was confusing to follow. On December 15 we replaced it with our first animated SVG. Since then, animated SVGs are how we explain a basic workflow or a piece of key knowledge. In the [Qwen4 walkthrough](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/notebooks/README.md), they show how a router picks experts, prefill versus decode, and why file size, RAM and VRAM differ.
+Later, in YouTube-SideKick's data pipeline, I noticed that Mermaid turned the pipeline into a long flowchart that was confusing to follow. On December 15 I decided to replace it with my first animated SVG (with help from Claude). Since then, animated SVGs are how I explain a basic workflow or a piece of key knowledge. In the [Qwen4 walkthrough](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/notebooks/README.md), SVGs show how a router picks experts, prefill versus decode, and why file size, RAM and VRAM differ.
 
 ## Who helped
 

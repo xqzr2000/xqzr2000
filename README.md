@@ -93,9 +93,7 @@ These are **plans or work in progress**, not completed portfolio results.
 - **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
 - **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs distinguish my decisions, experiments, review, and implementation from AI-generated code.
 
-**A completed example:** In [Qwen4 v1.0.0](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0), I worked with a team of AI agents through a documented **plan PR → approved notebook run → archived evidence → independent review → results PR → release** workflow.
-
-Our reviews went beyond presentation improvements. [M0 corrected an architecture diagram](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github), while [M4 corrected prompt-token accounting and a unified-cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). We documented these corrections and acknowledged the remaining limitations rather than treating a successful notebook run as sufficient evidence.
+**An example of this approach:** My [Qwen4 project](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) documents the journey from experimental planning to execution, independent review, and release. The reviews caught substantive issues, including [an architecture diagram error](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github) and [mistakes in token accounting and cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). The published work preserves the evidence, corrections, and limitations alongside the results.
 
 ### Who We Are
 

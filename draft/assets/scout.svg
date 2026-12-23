@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Portfolio project thumbnail"><defs><clipPath id="round"><rect width="112" height="112" rx="20"/></clipPath></defs><g clip-path="url(#round)"><rect width="112" height="112" fill="#0b1730"/>
+<rect width="112" height="112" fill="#f1f5f4"/>
+<g fill="#fff" stroke="#607d85" stroke-width="2.5">
+<rect x="10" y="18" width="27" height="45" rx="4"/><rect x="10" y="70" width="27" height="26" rx="4"/>
+<rect x="69" y="16" width="32" height="34" rx="5"/><rect x="67" y="70" width="34" height="27" rx="4"/></g>
+<g stroke="#8cabb1" stroke-width="2"><path d="M17 29h13M17 38h13M17 47h13M17 80h13M17 88h13M74 81h20M74 89h20"/></g>
+<g fill="#4ac9b2"><circle cx="31" cy="55" r="2"/><circle cx="31" cy="90" r="2"/></g>
+<path d="M37 40h20v-7h12M37 84h18V58h30V50M55 58v26h12" fill="none" stroke="#3d7480" stroke-width="3" stroke-linecap="round"/>
+<g fill="#41bfaa" stroke="#fff" stroke-width="2"><circle cx="55" cy="40" r="5"/><circle cx="55" cy="58" r="5"/><circle cx="55" cy="84" r="5"/></g>
+<path d="M75 41l6-9 6 3 6-12" fill="none" stroke="#d68c47" stroke-width="2.5"/>
+</g></svg>

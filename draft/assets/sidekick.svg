@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Portfolio project thumbnail"><defs><clipPath id="round"><rect width="112" height="112" rx="20"/></clipPath></defs><g clip-path="url(#round)"><rect width="112" height="112" fill="#0b1730"/>
+<rect x="-4" y="-4" width="120" height="120" fill="#ef5629"/>
+<path d="M0 23H112M0 84H112" stroke="#ff8c50" stroke-width="2" opacity=".75"/>
+<rect x="18" y="29" width="77" height="57" rx="10" fill="#faeee7" stroke="#b73221" stroke-width="2"/>
+<rect x="29" y="39" width="55" height="36" rx="7" fill="#fa7a48"/>
+<path d="M52 45l19 12-19 12z" fill="#fff6ef"/>
+<g fill="#ffd5bc" stroke="#a82c20" stroke-width="2"><rect x="6" y="16" width="20" height="13" rx="3"/><rect x="80" y="13" width="24" height="15" rx="3"/><rect x="4" y="86" width="23" height="14" rx="3"/><rect x="83" y="87" width="24" height="14" rx="3"/></g>
+<g fill="#ba3424"><path d="M14 19l7 4-7 4zM89 17l7 4-7 4zM12 89l7 4-7 4zM92 90l7 4-7 4z"/></g>
+</g></svg>

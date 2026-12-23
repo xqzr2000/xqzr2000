@@ -6,11 +6,15 @@ I'm a Master of Data Science student at the University of Pittsburgh. I build sy
 
 My interest sits where **data science meets AI engineering**: understanding the problem, establishing a baseline, measuring what works, and making the system reliable enough to use. I also bring 15 years of experience designing and operating data systems for analytical laboratories. That experience shaped how I think about data quality, automation, and decisions that depend on trustworthy results.
 
-**Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [AI and model-training work](#ai-engineering-and-model-training) · [What I'm building next](#what-im-building-next)
+My projects connect three parts of that work: **training models to understand their foundations (CS336)**, **studying how larger models behave during inference (Qwen4)**, and **building useful, measurable systems around models (BaseAgent, SideKick, and Scout)**. Across all three, I try to keep the question, baseline, evidence, and limitations visible.
+
+**Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [Model training and inference](#ai-engineering-and-model-training) · [How I work](#how-i-work) · [What I'm building next](#what-im-building-next)
 
 > **Portfolio website and public interactive demo:** planned. Until they're ready, the repositories, experiment reports, and walkthrough notebooks linked here are the source of truth.
 
 ## Featured projects
+
+These three projects show the applied side of my work: making an analytical agent more reliable, evaluating a recommendation system, and keeping a data pipeline running. The model-training and inference studies that inform that work appear below.
 
 ### 1. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
 
@@ -54,15 +58,17 @@ During a documented week of unattended operation, Scout completed **14/14 schedu
 | Does a more complex recommender help? | Seven-video comparison: **66% vs. 49%** good suggestions; learned rankers did not beat the simple shipped score on held-out pools | Strong baselines and careful labels can matter more than model complexity. |
 | Can a data pipeline operate without constant supervision? | Scout: **14/14 sweeps**, seven digests and seven backups in a recorded week | Automation is an operational responsibility, not just a working script. |
 | Can an evaluator's errors be measured and reduced? | CMU A2 adaptation: macro-MCC **0.5235 → 0.8726** on 110 public seed runs | An evaluation system itself needs failure analysis and testing. |
+| What is the memory–speed cost of a CPU expert-layer request? | [Qwen4 M2](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m2_20261222T194723Z_731d00/README.md): **3,354 MiB less highest sampled GPU memory**, but median decode **106.74 → 72.27 tokens/s** | A configuration-level trade-off is measurable even when final tensor placement is not traced. |
+| Is reserving context capacity the same as processing a longer prompt? | [Qwen4 M3](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m3_20261223T024704Z_cf433b/README.md): **4K → 8K** with the same **299 tokens** added **100 MiB** at readiness | Separate reserved cache capacity from the cost of actual token processing. |
 
 ## AI engineering and model training
 
-I also work through the foundations behind the applied projects: how models are trained, how agents use tools, and how to evaluate their behavior. These are **independent learning projects**, not claims of official course enrollment or course-equivalent grading.
+The featured projects focus on useful systems. The work below explores their foundations: training Transformer models, understanding inference on larger architectures, and learning how tool-using agents behave under evaluation. The progression from **CS336 model training → Qwen4 inference experiments → applied AI systems** is part of how I learn. These are **independent learning projects**, not claims of official course enrollment or course-equivalent grading.
 
 | Project | What it demonstrates |
 | --- | --- |
 | [Stanford CS336 Llama Adaptation](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) | Trained three models from random weights, in a learn → practice → challenge sequence. A **22.7M**-parameter Transformer on TinyStories, then a **124.7M**-parameter Llama-style model on **10B FineWeb-Edu tokens** (**31.19%** HellaSwag against **29.65%** for GPT-2 124M; SST-5 fine-tune level with GPT-2 124M). Then a **1.38B**-parameter model on 6.93B ClimbMix tokens on an 8×H100 Modal node, reaching **DCLM CORE 0.2584** against GPT-2 XL's 0.2565 (one run, inside the spread of identical runs, so *level with*, not *better than*). After SFT and DPO, both chat models are [released on Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT). Track 3 cost **USD 156.10** on Modal. [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md) · [Track 3](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation#3-track-3-a-gpt-2-xl-level-model) · [Chat notebook](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/notebooks/Track3_Chat.ipynb). |
-| [Qwen4-35B-A3B on Colab A100](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) | Self-hosted a 35B sparse mixture-of-experts model on one Colab A100 with Ollama and a Gradio streaming chat (December 20, 2026). This is a first hosting milestone, not a benchmark. The project's real question is how sparse MoE and hybrid attention work, compared with my dense CS336 Llama. Controlled memory-placement and context-length studies are planned. [First hosting milestone](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/docs/FIRST_HOSTING_MILESTONE.md). |
+| [Qwen4-35B-A3B on Colab A100](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) · **[v1.0.0 release](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0)** | **Complete (December 2026 UTC).** Building on our 1.38B dense Transformer in CS336, we studied Qwen4's sparse MoE routing, hybrid attention, quantized weights, and inference memory. The first **Ollama + Gradio** chat was a qualitative hosting milestone; controlled **`llama.cpp`** experiments then tested predictions on Colab A100s. In M2, requesting eight CPU expert layers saved **3,354 MiB of highest sampled GPU memory**, with median decode changing **106.74 → 72.27 tokens/s** (exact tensor placement unverified). In M3, 4K → 8K configured context added **100 MiB** at readiness for the same 299-token prompt. M4 reconstructed the evidence on CPU, with **119 archive file digests verified** and documented corrections from independent review. The project also records how Russell, ChatGPT, the Colab agent (powered by Gemini), and Codex collaborated. [Illustrated walkthrough](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/notebooks/README.md) · [Synthesis](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/docs/M4_SYNTHESIS.md) · [Independent review](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). |
 | [CMU 11-768 A1 — Agent sandbox](https://github.com/xqzr2000/cmu-11-768-assignment-1) | Built a reusable Docker sandbox and studied agent tools, context compaction, and code-repair evaluation. |
 | [CMU 11-768 A2 — Evaluating agents](https://github.com/xqzr2000/cmu-11-768-assignment-2) | Improved a visualization-agent evaluator, documented false positives and negatives, and tested its limits. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf). |
 | [CMU 11-768 A3 — Agent reinforcement learning](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Implemented RL training components and post-trained Qwen3.5-4B using Modal H100s; on 50 TextCraft tasks, measured **14% → 68% pass@4** for base versus the step-41 adapter. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md). |
@@ -77,7 +83,7 @@ These are **plans or work in progress**, not completed portfolio results.
 3. **Ranking methods on public data.** SideKick's next study asks how much training data a learned ranker needs to beat a fixed score, starting with news clicks (MIND-small), then short videos (KuaiRec). It starts in January 2027 at the earliest.
 4. **A public portfolio and bounded interactive demo.** Publish project case studies on a portfolio website and offer a safe, reproducible demonstration of Jack, the BaseAgent coordinator. This is not yet deployed.
 
-[SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR), a budget-constrained vision-language OCR training experiment, is still in its setup/planning phase; no trained result is claimed. The Qwen4 MoE architecture studies are planned too.
+[SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR), a budget-constrained vision-language OCR training experiment, is still in its setup/planning phase; no trained result is claimed.
 
 ## How I work
 
@@ -87,7 +93,11 @@ These are **plans or work in progress**, not completed portfolio results.
 - **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
 - **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs distinguish my decisions, experiments, review, and implementation from AI-generated code.
 
-**A concrete example of how I work with AI agents:** [How we work on Qwen4](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md) documents my collaboration with ChatGPT, a Colab agent, and Codex. In that project, **“we” means me and the AI agents**, with distinct responsibilities for choosing research questions, running notebooks, checking evidence, and approving changes. The [M0 review record](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github) shows a concrete error caught and corrected during review. The full plan → run → results-PR sequence is the protocol for upcoming experiments, not a completed end-to-end result.
+**A completed example:** In [Qwen4 v1.0.0](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0), we followed a documented **plan PR → approved notebook run → archived evidence → independent review → results PR → release** process. The review caught more than presentation issues: [M0 corrected an architecture diagram](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github), and [M4 corrected prompt-token accounting and a unified-cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). We published both the corrections and the limitations rather than treating a passing notebook as sufficient proof.
+
+### Who We Are
+
+This is **Russell's personal profile**, so **“I” refers to Russell**. In our collaborative research documents, **“we” means Russell and the participating AI agents**; it does not imply that everyone performed every task. In Qwen4, Russell chose the learning goals, made GPU-budget and acceptance decisions, and worked with the Colab agent on the runs. **ChatGPT** helped plan experiments and develop the technical narrative; the **Colab agent, powered by Gemini**, helped prepare and execute notebooks; **Codex** independently checked archived evidence, corrected errors, and prepared reviewed repository changes. AI agents also contributed substantial drafting and implementation work. The [project's Who We Are section](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#who-we-are) records the contribution and writing convention in greater detail.
 
 ## Earlier prototypes and learning notes
 
@@ -95,4 +105,4 @@ I also explored product concepts and multi-agent interfaces through [SideBuySide
 
 ---
 
-**Interested in applied ML, data science, or AI engineering?** Start with one of the three featured projects above. Each links to its results, limitations, and reproducible walkthrough.
+**Interested in applied ML, data science, or AI engineering?** Start with one of the three featured projects for applied work. For the model-engineering path, follow [CS336 training](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) into the completed [Qwen4 inference study](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0). Each project links to results, limitations, and a walkthrough.

@@ -25,9 +25,40 @@ My work connects **training language models to understand their foundations (CS3
 
 ## Featured projects
 
-These three projects show the applied side of my work: making an analytical agent more reliable, evaluating a recommendation system, and keeping a data pipeline running. The model-training and inference studies that inform that work appear below.
+Six places to start, spanning applied machine learning, reliable agents, operational data systems, model training and inference. Each repository links to its code, walkthroughs, results and documented limitations.
 
-### 1. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
+<table>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/Russells_BaseAgent"><img src="./assets/baseagent.svg" alt="BaseAgent illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/Russells_BaseAgent">1. BaseAgent</a></strong><br>AI agents, benchmarking, tool use and reliability.</td>
+  </tr>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/YouTube-SideKick"><img src="./assets/sidekick.svg" alt="SideKick illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/YouTube-SideKick">2. SideKick</a></strong><br>Applied data science, recommendation systems, experimentation and product thinking.</td>
+  </tr>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/russells-scout"><img src="./assets/scout.svg" alt="Scout illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/russells-scout">3. Scout</a></strong><br>Data engineering and unattended system operations.</td>
+  </tr>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation"><img src="./assets/cs336.svg" alt="CS336 Llama Adaptation illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation">4. CS336 Llama Adaptation</a></strong><br>Understanding and training language models from first principles.</td>
+  </tr>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100"><img src="./assets/qwen4.svg" alt="Qwen4 Inference Study illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100">5. Qwen4 Inference Study</a></strong><br>Inference architecture, measurement and evidence-backed human–AI collaboration.</td>
+  </tr>
+  <tr>
+    <td width="104" align="center"><a href="https://github.com/xqzr2000/Mario_Ops"><img src="./assets/mario-ops.svg" alt="Mario Ops illustration" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/xqzr2000/Mario_Ops">6. Mario Ops</a></strong><br>Reinforcement learning, computer vision, agent design and a personal learning journey.</td>
+  </tr>
+</table>
+
+### Applied project case studies
+
+The first three projects show the applied side of my work: making an analytical agent more reliable, evaluating a recommendation system and keeping a data pipeline running. The model-training and inference studies appear in the [section below](#ai-engineering-and-model-training).
+
+### [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
 
 **AI engineering · tool use · evaluation · reproducibility**
 
@@ -39,7 +70,7 @@ On the 450-question DABStep benchmark, five measured versions improved accuracy 
 
 [Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
 
-### 2. [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
+### [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
 
 **Applied ML · recommendation systems · labeling · experimentation**
 
@@ -51,7 +82,7 @@ In a comparison covering **seven current videos**, **66%** of SideKick's top-ten
 
 [Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Benchmark plan](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
 
-### 3. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
+### [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
 
 **Python · PostgreSQL · ETL · scheduling · monitoring**
 
@@ -73,7 +104,7 @@ The headline numbers are only part of the story. These smaller investigations do
 
 ## AI engineering and model training
 
-The featured projects focus on useful systems. The work below explores their foundations: training Transformer models, understanding inference on larger architectures, and learning how tool-using agents behave under evaluation. The progression from **CS336 model training → Qwen4 inference experiments → applied AI systems** is part of how I learn. These are **independent learning projects**, not claims of official course enrollment or course-equivalent grading.
+The applied case studies focus on useful systems. The work below explores their foundations: training Transformer models, understanding inference on larger architectures, and learning how tool-using agents behave under evaluation. The progression from **CS336 model training → Qwen4 inference experiments → applied AI systems** is part of how I learn. These are **independent learning projects**, not claims of official course enrollment or course-equivalent grading.
 
 | Project | What it demonstrates |
 | --- | --- |
@@ -121,4 +152,4 @@ I also explored product concepts and multi-agent interfaces through [SideBuySide
 
 ---
 
-**Interested in applied ML, data science, or AI engineering?** Start with one of the three featured projects for applied work. For the model-engineering path, follow [CS336 training](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) into the completed [Qwen4 inference study](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0). Each project links to results, limitations, and a walkthrough.
+**Interested in applied ML, data science, or AI engineering?** Start with the six featured projects above, or explore the three detailed applied case studies. For the model-engineering path, follow [CS336 training](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) into the completed [Qwen4 inference study](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0). Each project links to results, limitations, and a walkthrough.

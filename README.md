@@ -1,7 +1,5 @@
 # Hi, I'm Russell
 
-**Data Scientist & AI Engineer | Applied machine learning, data systems, and reliable AI agents**
-
 I'm a Master of Data Science student at the University of Pittsburgh. I build systems that collect and analyze data, test competing approaches, and turn the results into useful tools.
 
 My interest sits where **data science meets AI engineering**: understanding the problem, establishing a baseline, measuring what works, and making the system reliable enough to use. I also bring 15 years of experience designing and operating data systems for analytical laboratories. That experience shaped how I think about data quality, automation, and decisions that depend on trustworthy results.

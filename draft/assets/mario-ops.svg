@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Portfolio project thumbnail"><defs><clipPath id="round"><rect width="112" height="112" rx="20"/></clipPath></defs><g clip-path="url(#round)"><rect width="112" height="112" fill="#0b1730"/>
+<rect width="112" height="112" fill="#239cf2"/>
+<g fill="#f9feff"><rect x="14" y="23" width="20" height="8"/><rect x="25" y="15" width="20" height="12"/><rect x="73" y="20" width="18" height="7"/><rect x="80" y="13" width="20" height="12"/></g>
+<rect x="0" y="91" width="112" height="21" fill="#bd6b32"/>
+<g stroke="#603b24" stroke-width="2"><path d="M0 91H112M0 102H112M16 91v11M49 91v11M82 91v11M0 102v10M33 102v10M66 102v10M99 102v10"/></g>
+<rect x="69" y="60" width="29" height="31" fill="#23b948" stroke="#0b7134" stroke-width="3"/>
+<rect x="65" y="55" width="37" height="9" fill="#51e75e" stroke="#087b38" stroke-width="3"/>
+<g fill="#f8d252" stroke="#d7841a" stroke-width="2"><circle cx="46" cy="41" r="8"/><circle cx="23" cy="53" r="7"/></g>
+<g><rect x="33" y="64" width="15" height="7" fill="#c92c2c"/><rect x="29" y="71" width="24" height="11" fill="#e9ad74"/><rect x="35" y="81" width="15" height="10" fill="#254dab"/><rect x="29" y="87" width="9" height="4" fill="#302d31"/><rect x="47" y="87" width="9" height="4" fill="#302d31"/></g>
+</g></svg>

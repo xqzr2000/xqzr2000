@@ -93,11 +93,20 @@ These are **plans or work in progress**, not completed portfolio results.
 - **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
 - **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs distinguish my decisions, experiments, review, and implementation from AI-generated code.
 
-**A completed example:** In [Qwen4 v1.0.0](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0), we followed a documented **plan PR → approved notebook run → archived evidence → independent review → results PR → release** process. The review caught more than presentation issues: [M0 corrected an architecture diagram](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github), and [M4 corrected prompt-token accounting and a unified-cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). We published both the corrections and the limitations rather than treating a passing notebook as sufficient proof.
+**A completed example:** In [Qwen4 v1.0.0](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0), I worked with a team of AI agents through a documented **plan PR → approved notebook run → archived evidence → independent review → results PR → release** workflow.
+
+Our reviews went beyond presentation improvements. [M0 corrected an architecture diagram](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github), while [M4 corrected prompt-token accounting and a unified-cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). We documented these corrections and acknowledged the remaining limitations rather than treating a successful notebook run as sufficient evidence.
 
 ### Who We Are
 
-This is **Russell's personal profile**, so **“I” refers to Russell**. In our collaborative research documents, **“we” means Russell and the participating AI agents**; it does not imply that everyone performed every task. In Qwen4, Russell chose the learning goals, made GPU-budget and acceptance decisions, and worked with the Colab agent on the runs. **ChatGPT** helped plan experiments and develop the technical narrative; the **Colab agent, powered by Gemini**, helped prepare and execute notebooks; **Codex** independently checked archived evidence, corrected errors, and prepared reviewed repository changes. AI agents also contributed substantial drafting and implementation work. The [project's Who We Are section](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#who-we-are) records the contribution and writing convention in greater detail.
+This is my personal GitHub profile. I use **“I”** when describing my own learning, decisions, and reflections, and **“we”** when referring to the collaborative work between myself and a team of AI agents. This does not mean every contributor participated in every task.
+
+In the Qwen4 project, I defined the learning goals, made GPU-budget and acceptance decisions, and collaborated with the Colab agent on experiments. **ChatGPT** helped develop research plans, design experiments, and explain technical concepts. The **Gemini-powered Colab agent** helped prepare and execute notebooks. **Codex** independently reviewed archived evidence, identified and corrected errors, and prepared repository changes for review.
+
+The AI agents contributed substantial technical implementation, analysis, and writing. My role was to guide the learning direction, question assumptions, evaluate results, and make final decisions. Together, we developed a workflow in which human judgment and AI capabilities complement each other, with our contributions, corrections, and limitations documented openly.
+
+The project's [Who We Are section](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#who-we-are) explains our respective roles and shared writing conventions in greater detail.
+
 
 ## Earlier prototypes and learning notes
 

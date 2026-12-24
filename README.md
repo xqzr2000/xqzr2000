@@ -6,6 +6,8 @@ My interest sits where **data science meets AI engineering**: understanding the 
 
 My projects connect three parts of that work: **training models to understand their foundations (CS336)**, **studying how larger models behave during inference (Qwen4)**, and **building useful, measurable systems around models (BaseAgent, SideKick, and Scout)**. Across all three, I try to keep the question, baseline, evidence, and limitations visible.
 
+I build these projects with a team of AI agents, who write most of the code. [Here is what that shows about me](#who-we-are).
+
 **Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [Model training and inference](#ai-engineering-and-model-training) · [How I work](#how-i-work) · [What I'm building next](#what-im-building-next)
 
 > **Portfolio website and public interactive demo:** planned. Until they're ready, the repositories, experiment reports, and walkthrough notebooks linked here are the source of truth.
@@ -89,20 +91,32 @@ These are **plans or work in progress**, not completed portfolio results.
 - **Treat data and evaluation as engineering work.** Label examples, test assumptions, compare alternatives, and report limitations.
 - **Follow failures back to the system.** Inspect logs and trajectories, reproduce mistakes, and test whether a change actually improves outcomes.
 - **Make the work inspectable.** Publish walkthrough notebooks, experiment reports, runnable examples, and costs when relevant.
-- **Be explicit about AI assistance.** I use coding agents in some projects and document their contributions; project READMEs document my responsibilities and the AI agents' contributions to implementation, analysis, and writing.
+- **Be explicit about AI assistance.** Agents write most of the code in these projects; project READMEs document my responsibilities and the AI agents' contributions to implementation, analysis, and writing.
 
 **An example of this approach:** My [Qwen4 project](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) documents the journey from experimental planning to execution, independent review, and release. The reviews caught substantive issues, including [an architecture diagram error](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#how-a-correction-travels-from-colab-to-github) and [mistakes in token accounting and cache interpretation](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). The published work preserves the evidence, corrections, and limitations alongside the results.
 
 ### Who We Are
 
-This is my personal GitHub profile. I use **“I”** when describing my own learning, decisions, and reflections, and **“we”** when referring to the collaborative work between myself and a team of AI agents. This does not mean every contributor participated in every task.
+We are Russell and a team of AI agents: ChatGPT, Codex, Claude and the Gemini-powered Colab agent. The agents write most of the code, so please don't read these projects as a showcase of my coding ability. What they show is project experience:
 
-In the Qwen4 project, I defined the learning goals, made GPU-budget and acceptance decisions, and collaborated with the Colab agent on experiments. **ChatGPT** helped develop research plans, design experiments, and explain technical concepts. The **Gemini-powered Colab agent** helped prepare and execute notebooks. **Codex** independently reviewed archived evidence, identified and corrected errors, and prepared repository changes for review.
+- **Seeing the whole picture.** I decide what to build, in what order, and what counts as done. In [CS336](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) we went from a 22.7M model to 124.7M, then 1.38B.
+- **Choosing which details to learn.** I can't go deep on everything, so I pick. In [Qwen4](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) I focused on mixture of experts and hybrid attention, and stopped when another tool wouldn't have taught me more.
+- **Putting computing power to work with a team of agents.** Together we use local and cloud machines, from my own Ubuntu server to AWS and Modal Labs. Most of this was out of my reach before.
 
-The AI agents contributed substantial technical implementation, analysis, and writing. My role was to guide the learning direction, question assumptions, evaluate results, and make final decisions. Together, we developed a workflow in which human judgment and AI capabilities complement each other, with our contributions, corrections, and limitations documented openly.
+I set the budgets, question the results and make the final decisions, and I answer for them.
 
-The project's [Who We Are section](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#who-we-are) explains our respective roles and shared writing conventions in greater detail.
+**Our cloud experience so far.** We keep "cloud-walker" journals of what we ran, what it cost and what went wrong:
 
+| Platform | What we have done | Record |
+| --- | --- | --- |
+| **Modal Labs** | Trained a 1.38B model on eight H100s (USD 156.10), and post-trained a 4B model with reinforcement learning on up to four H100s per run (about USD 262) | Cloud-walker: [CS336](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/docs/cloud-walker-Modal.md) · [CMU A3](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/cloud-walker-Modal.md) |
+| **AWS** | Set up IAM roles, built and smoke-tested a training container on EC2, pushed it to ECR and shut the machine down. CPU only, no GPU training yet | Cloud-walker: [Mario Ops](https://github.com/xqzr2000/Mario_Ops/blob/main/Mario_AWS/docs/cloud-walker-AWS.md) |
+| **Google Colab** | Trained models on T4 and L4 GPUs, and ran a 4-bit 35B model on an A100 | [CS336](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md) · [Qwen4](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/notebooks/README.md) |
+| **GitHub Codespaces** | Our control room for writing, testing and launching the cloud jobs | Dev containers in most projects |
+
+*Planned, not started: Hugging Face compute, Azure and Google Cloud (GCP).*
+
+I use **“I”** for my own learning and decisions, and **“we”** for work shared with the agents. Who did what differs by project. [Qwen4's Who We Are section](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/agent-handoff/README.md#who-we-are) has the most detailed record, including what the reviews caught.
 
 ## Earlier prototypes and learning notes
 

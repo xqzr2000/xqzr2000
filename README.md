@@ -24,7 +24,7 @@ I built a reusable Python agent framework with specialist agents, tool validatio
 
 On the 450-question DABStep benchmark, five measured versions improved accuracy from **51.1% to 79.3%** (the final figure is the mean of two runs). Repeating an unchanged version revealed 42 questions whose outcomes flipped; changes to the tools and checks brought that down to **16**. The later improvement was as much about consistency as raw accuracy.
 
-**Now in progress:** the same agent on the 135 SQLite questions of Spider 2.0-Lite, a text-to-SQL benchmark where it must find the right tables and columns before writing a query. The questions were split into 45 dev and 90 held-out before any run, so the final score shows whether the improvements carry over to databases the agent never saw. No result is claimed yet.
+**Spider 2.0-Lite, closed December 23:** the same agent on the 135 SQLite questions of a text-to-SQL benchmark, where it must find the right tables and columns before writing a query. On the 45 questions we worked with, it went from **78% to 89%** over four versions. On 90 held-out questions about databases it had never seen, the gain **did not show** (53.5 correct before, 51.0 after, inside the noise). [Spider results](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/03-spider/RESULTS.md)
 
 [Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
 
@@ -78,8 +78,8 @@ The featured projects focus on useful systems. The work below explores their fou
 
 These are **plans or work in progress**, not completed portfolio results.
 
-1. **An applied SQL and data-quality case study.** lab-data-pipeline (private while it is being built) is a synthetic reconstruction of an analytical laboratory's data workflow: instrument records → validation → PostgreSQL → quality-control checks → client reporting. No employer data or code is used. Its first goal is a reproducible, tested data pipeline; a model-based QC experiment can follow.
-2. **A broader test of the analytical agent (in progress).** BaseAgent's data analyst is now working on Spider 2.0-Lite's text-to-SQL questions, to assess where the DABStep approach transfers and where it fails. Deployment, monitoring and an A/B test of two harness versions follow, by June 2027.
+1. **A lab data and quality-control pipeline (in progress).** [lab-data-pipeline](https://github.com/xqzr2000/lab-data-pipeline) takes water-test results from raw records to a compliance and turnaround report in PostgreSQL. It checks each result, sets problems aside with a reason, and says when a test can't answer the question. It runs on synthetic data today, with no proprietary or confidential material. Next: a reviewer step for held results, then a real public water-quality download.
+2. **The analytical agent, beyond benchmarks.** With DABStep and Spider 2.0-Lite closed, BaseAgent's next task is a Kaggle Playground competition. Deployment, monitoring and an A/B test of two harness versions follow, by June 2027.
 3. **Ranking methods on public data.** SideKick's next study asks how much training data a learned ranker needs to beat a fixed score, starting with news clicks (MIND-small), then short videos (KuaiRec). It starts in January 2027 at the earliest.
 4. **A public portfolio and bounded interactive demo.** Publish project case studies on a portfolio website and offer a safe, reproducible demonstration of Jack, the BaseAgent coordinator. This is not yet deployed.
 

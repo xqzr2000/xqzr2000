@@ -6,7 +6,7 @@ My interest sits where **data science meets AI engineering**: understanding the 
 
 My projects connect three parts of that work: **training models to understand their foundations (CS336)**, **studying how larger models behave during inference (Qwen4)**, and **building useful, measurable systems around models (BaseAgent, SideKick, and Scout)**. Across all three, I try to keep the question, baseline, evidence, and limitations visible.
 
-I build these projects with a team of AI agents, who write most of the code. [Here is what that shows about me](#who-we-are).
+I build these projects with a team of agents, who write most of the code. [Here is what that shows about me](#who-we-are).
 
 **Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [Model training and inference](#ai-engineering-and-model-training) · [How I work](#how-i-work) · [What I'm building next](#what-im-building-next)
 

@@ -97,7 +97,9 @@ These are **plans or work in progress**, not completed portfolio results.
 
 ### Who We Are
 
-We are Russell and a team of AI agents: ChatGPT, Codex, Claude and the Gemini-powered Colab agent. The agents write most of the code, so please don't read these projects as a showcase of my coding ability. What they show is project experience:
+We are Russell and a team of agents: ChatGPT, Codex, Claude, Antigravity and the Gemini-powered Colab agent. The agents write most of the code, so coding doesn't hold a project up. For my own coding, see my [study notes](https://github.com/xqzr2000/Russell-Study-ML), or ask me in an interview.
+
+What these projects show is project experience:
 
 - **Seeing the whole picture.** I decide what to build, in what order, and what counts as done. In [CS336](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) we went from a 22.7M model to 124.7M, then 1.38B.
 - **Choosing which details to learn.** I can't go deep on everything, so I pick. In [Qwen4](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) I focused on mixture of experts and hybrid attention, and stopped when another tool wouldn't have taught me more.

@@ -10,7 +10,7 @@ I build these projects with a team of agents, who write most of the code. [Here 
 
 **Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [Model training and inference](#ai-engineering-and-model-training) · [How I work](#how-i-work) · [What I'm building next](#what-im-building-next)
 
-> **Portfolio website and public interactive demo:** planned. Until they're ready, the repositories, experiment reports, and walkthrough notebooks linked here are the source of truth.
+> **Short on time? [Ask Jack instead](https://xqzr2000.github.io/ask-jack/)** ([source](https://github.com/xqzr2000/ask-jack)): a static visual preview of selected projects (`Mario Ops` and `Stanford CS336`), with live AI Q&A planned on Google Cloud Run. Jump straight into a card: [Mario Ops main finding](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+Mario+Ops%3A+what+was+the+main+finding%3F) · [CS336 22.7M to 1.38B](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+CS336%3A+how+did+the+3+tracks+scale+from+22.7M+to+1.38B%3F) · [Track 3 on Modal ($156)](https://xqzr2000.github.io/ask-jack/?q=How+did+the+1.38B+Track+3+model+reach+GPT-2+XL%27s+CORE+score+for+%24156%3F). The repositories, experiment reports, and walkthrough notebooks linked here remain the source of truth.
 
 ## Featured projects
 

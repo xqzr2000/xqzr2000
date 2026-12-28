@@ -10,7 +10,7 @@ I build these projects with a team of agents, who write most of the code. [Here 
 
 **Start here:** [Featured projects](#featured-projects) · [Selected results](#selected-results) · [Model training and inference](#ai-engineering-and-model-training) · [How I work](#how-i-work) · [What I'm building next](#what-im-building-next)
 
-> <a href="https://xqzr2000.github.io/ask-jack/"><img src="https://xqzr2000.github.io/ask-jack/jack-icon.png" width="36" height="36" align="absmiddle" alt="Ask Jack" /></a> **Short on time? [Ask Jack instead](https://xqzr2000.github.io/ask-jack/)** ([source](https://github.com/xqzr2000/ask-jack)): ready-made cards with the results, pictures and caveats of `BaseAgent`, `Mario Ops` and `Stanford CS336`.
+> <a href="https://xqzr2000.github.io/ask-jack/"><img src="https://xqzr2000.github.io/ask-jack/jack-icon.png" width="36" height="36" align="absmiddle" alt="Ask Jack" /></a> **Short on time? [Ask Jack instead](https://xqzr2000.github.io/ask-jack/)**: ready-made cards with the results, pictures and caveats of `BaseAgent`, `Mario Ops` and `Stanford CS336`.
 > Pick a card:
 > - [📈 BaseAgent: did it really get better?](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+BaseAgent%3A+did+the+agent+really+get+better%3F)
 > - [🍄 Mario Ops main finding](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+Mario+Ops%3A+what+was+the+main+finding%3F)

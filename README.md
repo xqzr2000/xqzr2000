@@ -2,7 +2,7 @@
 
 I'm a Master of Data Science student at the University of Pittsburgh. I build systems that collect and analyze data, test competing approaches, and turn the results into useful tools.
 
-My interest sits where **data science meets AI engineering**: understanding the problem, establishing a baseline, measuring what works, and making the system reliable enough to use. I also bring 15 years of experience designing and operating data systems for analytical laboratories. That experience shaped how I think about data quality, automation, and decisions that depend on trustworthy results.
+My interest sits where **data science meets AI engineering**: understanding the problem, establishing a baseline, measuring what works, and making the system reliable enough to use. I also bring 15 years of experience designing and operating data systems for analytical laboratories. That experience shaped how I think about data quality, automation, and decisions that depend on trustworthy results. It also leads to my main project now: a [lab data pipeline](https://github.com/xqzr2000/lab-data-pipeline) that checks water-test results and says when a test can't answer the question.
 
 My projects connect three parts of that work: **training models to understand their foundations (CS336)**, **studying how larger models behave during inference (Qwen4)**, and **building useful, measurable systems around models (BaseAgent, SideKick, and Scout)**. Across all three, I try to keep the question, baseline, evidence, and limitations visible.
 
@@ -14,9 +14,7 @@ I build these projects with a team of agents, who write most of the code. [Here 
 > Pick a card:
 > - [📈 BaseAgent: did it really get better?](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+BaseAgent%3A+did+the+agent+really+get+better%3F)
 > - [🍄 Mario Ops main finding](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+Mario+Ops%3A+what+was+the+main+finding%3F)
-> - [🤗 CS336 22.7M to 1.38B](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+CS336%3A+how+did+the+3+tracks+scale+from+22.7M+to+1.38B%3F).
-
-The repositories, experiment reports, and walkthrough notebooks linked here remain the source of truth.
+> - [🤗 CS336 22.7M to 1.38B](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+CS336%3A+how+did+the+3+tracks+scale+from+22.7M+to+1.38B%3F)
 
 ## Featured projects
 
@@ -78,13 +76,13 @@ The featured projects focus on useful systems. The work below explores their fou
 | [CMU 11-768 A1 — Agent sandbox](https://github.com/xqzr2000/cmu-11-768-assignment-1) | Built a reusable Docker sandbox and studied agent tools, context compaction, and code-repair evaluation. |
 | [CMU 11-768 A2 — Evaluating agents](https://github.com/xqzr2000/cmu-11-768-assignment-2) | Improved a visualization-agent evaluator, documented false positives and negatives, and tested its limits. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf). |
 | [CMU 11-768 A3 — Agent reinforcement learning](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Implemented RL training components and post-trained Qwen3.5-4B using Modal H100s; on 50 TextCraft tasks, measured **14% → 68% pass@4** for base versus the step-41 adapter. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md). |
-| [Mario Ops](https://github.com/xqzr2000/Mario_Ops) | **Complete (December 2026)**, my first reinforcement-learning project. Compared Double DQN training and screenshot-driven vision agents in Super Mario Bros. The latest experiment records **two consecutive World 1-1 finishes**, alongside unsuccessful attempts and controller observations. [Vision-agent experiments](https://github.com/xqzr2000/Mario_Ops/blob/main/Mario_OpenAI/README.md) · [Reflection](https://github.com/xqzr2000/Russell-Study-ML/blob/main/Project_Reflections/Mario_Ops.md). |
+| [Mario Ops](https://github.com/xqzr2000/Mario_Ops) | **Complete (December 2026)**, my first reinforcement-learning project. Compared Double DQN training and screenshot-driven vision agents in Super Mario Bros. In 21 controlled games on World 1-1, GPT-6.3 Astra reached the flag in **5 of 9** and two smaller models in **0 of 12**. The model mattered; the in-game notes showed no measurable gain. [Vision-agent experiments](https://github.com/xqzr2000/Mario_Ops/blob/main/Mario_OpenAI/README.md) · [Reflection](https://github.com/xqzr2000/Russell-Study-ML/blob/main/Project_Reflections/Mario_Ops.md). |
 
 ## What I'm building next
 
 These are **plans or work in progress**, not completed portfolio results.
 
-1. **A lab data and quality-control pipeline (in progress).** [lab-data-pipeline](https://github.com/xqzr2000/lab-data-pipeline) takes water-test results from raw records to a compliance and turnaround report in PostgreSQL. It checks each result, sets problems aside with a reason, and says when a test can't answer the question. It runs on synthetic data today, with no proprietary or confidential material. Next: a reviewer step for held results, then a real public water-quality download.
+1. **A lab data and quality-control pipeline (in progress, my main project now).** [lab-data-pipeline](https://github.com/xqzr2000/lab-data-pipeline) takes water-test results from raw records to a compliance and turnaround report in PostgreSQL. It checks each result, sets problems aside with a reason, and says when a test can't answer the question. It runs on synthetic data today, with no proprietary or confidential material. Next: a reviewer step for held results, then a real public water-quality download.
 2. **Teaching the analytical agent lab judgment.** With DABStep and Spider 2.0-Lite closed, BaseAgent's next task is learning how I judge laboratory data: when a result can be trusted, and when it needs checking first. The agent will answer the same questions without and with that judgment, with some questions held back, to measure what it adds.
 3. **Ranking methods on public data.** SideKick's next study asks how much training data a learned ranker needs to beat a fixed score, starting with news clicks (MIND-small), then short videos (KuaiRec). It starts in January 2027 at the earliest.
 4. **More Ask Jack cards.** [Ask Jack](https://xqzr2000.github.io/ask-jack/) shows three projects today. Cards for the lab data pipeline, SideKick and Scout come next.

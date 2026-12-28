@@ -14,7 +14,9 @@ I build these projects with a team of agents, who write most of the code. [Here 
 > Pick a card:
 > - [📈 BaseAgent: did it really get better?](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+BaseAgent%3A+did+the+agent+really+get+better%3F)
 > - [🍄 Mario Ops main finding](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+Mario+Ops%3A+what+was+the+main+finding%3F)
-> - [🤗 CS336 22.7M to 1.38B](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+CS336%3A+how+did+the+3+tracks+scale+from+22.7M+to+1.38B%3F). The repositories, experiment reports, and walkthrough notebooks linked here remain the source of truth.
+> - [🤗 CS336 22.7M to 1.38B](https://xqzr2000.github.io/ask-jack/?q=Walk+me+through+CS336%3A+how+did+the+3+tracks+scale+from+22.7M+to+1.38B%3F).
+
+The repositories, experiment reports, and walkthrough notebooks linked here remain the source of truth.
 
 ## Featured projects
 

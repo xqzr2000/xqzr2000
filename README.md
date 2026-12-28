@@ -18,9 +18,19 @@ I build these projects with a team of agents, who write most of the code. [Here 
 
 ## Featured projects
 
-These three projects show the applied side of my work: making an analytical agent more reliable, evaluating a recommendation system, and keeping a data pipeline running. The model-training and inference studies that inform that work appear below.
+These four projects show the applied side of my work: building a regulated lab data pipeline, making an analytical agent more reliable, evaluating a recommendation system, and keeping a data pipeline running. The model-training and inference studies that inform that work appear below.
 
-### 1. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
+### 1. [Lab data pipeline: water-quality validation, QC, and reporting](https://github.com/xqzr2000/lab-data-pipeline)
+
+**Python · PostgreSQL · SQL views · data quality · automated testing**
+
+A three-layer PostgreSQL pipeline (`raw`, `validated`, `reporting`) that takes raw water-test records to a compliance and turnaround report. It checks each row against database and quality rules, routes bad records to a quarantine queue with a plain reason, holds only the results affected by a failed batch QC check, and reports elevated `<LOR` detection limits as **inconclusive** rather than a pass. Groups with fewer than five results are suppressed in the compliance view.
+
+**Working today (synthetic data, 50 automated tests):** full ingest-to-report path using Health Canada drinking-water limits and deliberate synthetic errors, with no proprietary or confidential material. **Next (planned, not built yet):** a reviewer step for reruns and two-person releases, loading a real public BC water-quality download, and a Power BI dashboard.
+
+[Walkthrough notebook](https://github.com/xqzr2000/lab-data-pipeline/blob/main/notebooks/01_v1_walkthrough.ipynb) · [Design decisions](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/decisions.md) · [Architecture](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/architecture.md) · [Roadmap](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/roadmap.md)
+
+### 2. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
 
 **AI engineering · tool use · evaluation · reproducibility**
 
@@ -32,7 +42,7 @@ On the 450-question DABStep benchmark, five measured versions improved accuracy 
 
 [Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
 
-### 2. [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
+### 3. [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
 
 **Applied ML · recommendation systems · labeling · experimentation**
 
@@ -44,7 +54,7 @@ In a comparison covering **seven current videos**, **66%** of SideKick's top-ten
 
 [Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Benchmark plan](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
 
-### 3. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
+### 4. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
 
 **Python · PostgreSQL · ETL · scheduling · monitoring**
 
@@ -82,10 +92,10 @@ The featured projects focus on useful systems. The work below explores their fou
 
 These are **plans or work in progress**, not completed portfolio results.
 
-1. **A lab data and quality-control pipeline (in progress, my main project now).** [lab-data-pipeline](https://github.com/xqzr2000/lab-data-pipeline) takes water-test results from raw records to a compliance and turnaround report in PostgreSQL. It checks each result, sets problems aside with a reason, and says when a test can't answer the question. It runs on synthetic data today, with no proprietary or confidential material. Next: a reviewer step for held results, then a real public water-quality download.
+1. **Lab data pipeline next steps (in progress, my main project now).** With the v1 synthetic ingest-to-report pipeline working in PostgreSQL, next comes a reviewer step for held results (reruns and two-person releases), loading a real public BC water-quality download, and a Power BI dashboard.
 2. **Teaching the analytical agent lab judgment.** With DABStep and Spider 2.0-Lite closed, BaseAgent's next task is learning how I judge laboratory data: when a result can be trusted, and when it needs checking first. The agent will answer the same questions without and with that judgment, with some questions held back, to measure what it adds.
 3. **Ranking methods on public data.** SideKick's next study asks how much training data a learned ranker needs to beat a fixed score, starting with news clicks (MIND-small), then short videos (KuaiRec). It starts in January 2027 at the earliest.
-4. **More Ask Jack cards.** [Ask Jack](https://xqzr2000.github.io/ask-jack/) shows three projects today. Cards for the lab data pipeline, SideKick and Scout come next.
+4. **Ask Jack.** [Ask Jack](https://xqzr2000.github.io/ask-jack/) is live with three projects today (BaseAgent, Mario Ops and CS336). Adding more project cards is paused for now while I focus on the projects above.
 
 [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR), a budget-constrained vision-language OCR training experiment, is still in its setup/planning phase; no trained result is claimed.
 
@@ -130,4 +140,4 @@ I also explored product concepts and multi-agent interfaces through [SideBuySide
 
 ---
 
-**Interested in applied ML, data science, or AI engineering?** Start with one of the three featured projects for applied work. For the model-engineering path, follow [CS336 training](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) into the completed [Qwen4 inference study](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0). Each project links to results, limitations, and a walkthrough.
+**Interested in applied ML, data science, or AI engineering?** Start with one of the four featured projects for applied work. For the model-engineering path, follow [CS336 training](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) into the completed [Qwen4 inference study](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/releases/tag/v1.0.0). Each project links to results, limitations, and a walkthrough.

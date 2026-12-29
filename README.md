@@ -30,7 +30,7 @@ A three-layer PostgreSQL pipeline (`raw`, `validated`, `reporting`) that takes r
 
 [Walkthrough notebook](https://github.com/xqzr2000/lab-data-pipeline/blob/main/notebooks/01_v1_walkthrough.ipynb) · [Design decisions](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/decisions.md) · [Architecture](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/architecture.md) · [Roadmap](https://github.com/xqzr2000/lab-data-pipeline/blob/main/docs/roadmap.md)
 
-### 2. [Russell's BaseAgent — reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
+### 2. [Russell's BaseAgent: reliable analytical AI agents](https://github.com/xqzr2000/Russells_BaseAgent)
 
 **AI engineering · tool use · evaluation · reproducibility**
 
@@ -42,19 +42,19 @@ On the 450-question DABStep benchmark, five measured versions improved accuracy 
 
 [Benchmark results and limitations](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/RESULTS.md) · [Reproducible walkthrough](https://github.com/xqzr2000/Russells_BaseAgent/blob/main/showcase/02-dabstep/DABStep_Walkthrough.ipynb) · [Project showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase)
 
-### 3. [SideKick — applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
+### 3. [SideKick: applied data science for digital products](https://github.com/xqzr2000/YouTube-SideKick)
 
 **Applied ML · recommendation systems · labeling · experimentation**
 
 SideKick started as a YouTube recommender: a local pipeline and Chrome side panel that suggests what to watch next based on a viewer's interests rather than popularity alone. I built an evaluation process around **846 manually assigned relevance labels**, compared embeddings, ranking models, and simpler baselines, and kept the simpler ranking approach when learned models failed to improve held-out results.
 
-In a comparison covering **seven current videos**, **66%** of SideKick's top-ten recommendations were labeled good, versus **49%** of YouTube's first ten. This is a small offline comparison—not evidence of a general improvement for all users. The repository explains the experimental design and limitations.
+In a comparison covering **seven current videos**, **66%** of SideKick's top-ten recommendations were labeled good, versus **49%** of YouTube's first ten. This is a small offline comparison, not evidence of a general improvement for all users. The repository explains the experimental design and limitations.
 
 **Now in progress:** SQL analysis of synthetic panel events, to work out what a trustworthy click rate is. A test of the ranking methods on public data is planned next. No result is claimed yet.
 
 [Ranking experiments](https://github.com/xqzr2000/YouTube-SideKick/blob/main/reports/E4-ranker.md) · [Benchmark plan](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md) · [Walkthrough](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/YouTube_SideKick_Project_Walkthrough.ipynb) · [Development and AI-use log](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/devlog.md)
 
-### 4. [Russell's Scout — automated data collection and operations](https://github.com/xqzr2000/russells-scout)
+### 4. [Russell's Scout: automated data collection and operations](https://github.com/xqzr2000/russells-scout)
 
 **Python · PostgreSQL · ETL · scheduling · monitoring**
 
@@ -83,9 +83,9 @@ The featured projects focus on useful systems. The work below explores their fou
 | --- | --- |
 | [Stanford CS336 Llama Adaptation](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) | Trained three models from random weights, in a learn → practice → challenge sequence. A **22.7M**-parameter Transformer on TinyStories, then a **124.7M**-parameter Llama-style model on **10B FineWeb-Edu tokens** (**31.19%** HellaSwag against **29.65%** for GPT-2 124M; SST-5 fine-tune level with GPT-2 124M). Then a **1.38B**-parameter model on 6.93B ClimbMix tokens on an 8×H100 Modal node, reaching **DCLM CORE 0.2584** against GPT-2 XL's 0.2565 (one run, inside the spread of identical runs, so *level with*, not *better than*). After SFT and DPO, both chat models are [released on Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT). Track 3 cost **USD 156.10** on Modal. [Training results](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/CS336_Colab/README.md) · [Track 3](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation#3-track-3-a-gpt-2-xl-level-model) · [Chat notebook](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation/blob/main/notebooks/Track3_Chat.ipynb). |
 | [Qwen4-35B-A3B on Colab A100](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) | **Complete (December 2026).** Building on my earlier CS336 study of a 1.38B dense Transformer, we explored Qwen4's sparse MoE routing, hybrid attention, quantized weights, and inference memory. The first **Ollama + Gradio** chat was a qualitative hosting milestone; controlled **`llama.cpp`** experiments then tested predictions on Colab A100s. In M2, requesting eight CPU expert layers saved **3,354 MiB of highest sampled GPU memory**, with median decode changing **106.74 → 72.27 tokens/s** (exact tensor placement unverified). In M3, 4K → 8K configured context added **100 MiB** at readiness for the same 299-token prompt. M4 reconstructed the evidence on CPU, with **119 archive file digests verified** and documented corrections from independent review. The project also documents the human–AI collaboration workflow behind the study. [Illustrated walkthrough](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/notebooks/README.md) · [Synthesis](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/docs/M4_SYNTHESIS.md) · [Independent review](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100/blob/main/results/m4_review/README.md). |
-| [CMU 11-768 A1 — Agent sandbox](https://github.com/xqzr2000/cmu-11-768-assignment-1) | Built a reusable Docker sandbox and studied agent tools, context compaction, and code-repair evaluation. |
-| [CMU 11-768 A2 — Evaluating agents](https://github.com/xqzr2000/cmu-11-768-assignment-2) | Improved a visualization-agent evaluator, documented false positives and negatives, and tested its limits. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf). |
-| [CMU 11-768 A3 — Agent reinforcement learning](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Implemented RL training components and post-trained Qwen3.5-4B using Modal H100s; on 50 TextCraft tasks, measured **14% → 68% pass@4** for base versus the step-41 adapter. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md). |
+| [CMU 11-768 A1: Agent sandbox](https://github.com/xqzr2000/cmu-11-768-assignment-1) | Built a reusable Docker sandbox and studied agent tools, context compaction, and code-repair evaluation. |
+| [CMU 11-768 A2: Evaluating agents](https://github.com/xqzr2000/cmu-11-768-assignment-2) | Improved a visualization-agent evaluator, documented false positives and negatives, and tested its limits. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-2/blob/main/report.pdf). |
+| [CMU 11-768 A3: Agent reinforcement learning](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Implemented RL training components and post-trained Qwen3.5-4B using Modal H100s; on 50 TextCraft tasks, measured **14% → 68% pass@4** for base versus the step-41 adapter. [Report](https://github.com/xqzr2000/cmu-11-768-assignment-3/blob/main/docs/Report.md). |
 | [Mario Ops](https://github.com/xqzr2000/Mario_Ops) | **Complete (December 2026)**, my first reinforcement-learning project. Compared Double DQN training and screenshot-driven vision agents in Super Mario Bros. In 21 controlled games on World 1-1, GPT-6.3 Astra reached the flag in **5 of 9** and two smaller models in **0 of 12**. The model mattered; the in-game notes showed no measurable gain. [Vision-agent experiments](https://github.com/xqzr2000/Mario_Ops/blob/main/Mario_OpenAI/README.md) · [Reflection](https://github.com/xqzr2000/Russell-Study-ML/blob/main/Project_Reflections/Mario_Ops.md). |
 
 ## What I'm building next
